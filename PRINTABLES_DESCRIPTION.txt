@@ -1,0 +1,27 @@
+TITLE: ODROID-M1 NAS Case with 2.5" Drive Bay and 60 mm Fan
+
+TAGS: odroid, odroid-m1, nas, case, enclosure, sbc, hdd, ssd, homeserver, fan
+
+CATEGORY: Gadgets > Computer / Electronics (choose the closest)
+
+LICENSE: Creative Commons - Attribution - Noncommercial
+
+DESCRIPTION:
+Enclosure for the ODROID-M1 with its stock heatsink, one 2.5" SATA drive (7 to 15 mm thick) and a 60 mm 5 V exhaust fan.
+
+STATUS: v1, checked in CAD against the official board and heatsink dimensions, NOT test-printed yet. Please print the fit test first and share your make or feedback.
+
+- No screws in the board: it rests on four posts under the heatsink and the lid holds it down
+- Drive mounts from the sides or the bottom; slotted holes fit any 2.5" drive
+- All ports open, plus PWR/SYS LED window and IR window
+- Side channel for the SATA cables
+- No supports needed
+
+PRINT SETTINGS: PETG, 0.2 mm, 3 walls, 20% infill, no supports. Base ~112 g, lid ~38 g.
+
+HARDWARE: drive 4x M3x4 (side) or 4x M3x5 countersunk (bottom); fan 60x60x10 5 V with 4x M3x16 + nuts; lid 4x M3x10 countersunk; 4 rubber feet; ODROID-M1 SATA cable.
+
+Fan wiring: red -> GPIO pin 4 (5 V), black -> GPIO pin 6 (GND).
+
+Source (OpenSCAD) on GitHub: <paste your GitHub link here>
+Reference dimensions: SBC Model Framework by hominoids.
